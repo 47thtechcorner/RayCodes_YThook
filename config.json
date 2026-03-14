@@ -1,0 +1,10 @@
+{
+    "model": "qwen3.5:0.8b",
+    "categories": [
+        "YouTube",
+        "Technology",
+        "AI"
+    ],
+    "geo": "india",
+    "think": false
+}
